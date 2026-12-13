@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ctx-shelf"
+version = "0.1.0"
+description = "Zero-dependency local MCP server for off-context command output and file indexing via SQLite FTS5"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+authors = [
+    { name = "Vefa Çağlar Özcan" },
+]
+keywords = ["mcp", "sqlite", "fts5", "llm", "context"]
+
+[project.scripts]
+ctx-shelf = "ctx_shelf.__main__:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
